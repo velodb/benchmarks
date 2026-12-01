@@ -1,10 +1,3 @@
-DROP CATALOG IF EXISTS `tpcds`;
-
-CREATE CATALOG `tpcds` PROPERTIES (
-    "type" = "trino-connector",
-    "trino.connector.name" = "tpcds",
-    "trino.tpcds.split-count" = "64"
-);
 create table call_center
 (
     cc_call_center_sk         integer               not null,
